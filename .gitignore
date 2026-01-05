@@ -1,28 +1,19 @@
-*/target/
-logs/*
-.DS_Store
-velocity.log
-!.mvn/wrapper/maven-wrapper.jar
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Environment
+.env
+.env.local
+*.env.*
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
+# Editors
+.vscode/
+.idea/
 
-### NetBeans ###
-/nbproject/private/
-/build/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# Dependencies
+node_modules/
+```
+chrome-extension.tar.gz

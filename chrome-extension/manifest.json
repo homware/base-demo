@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "文生图提示词自动生成-填充-执行工具",
+  "version": "1.0",
+  "description": "自动调用大模型API生成文生图提示词，自动填入页面文本框并点击生成按钮",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "文生图提示词自动处理工具"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

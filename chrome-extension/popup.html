@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>文生图提示词自动处理工具</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>文生图提示词自动处理工具</h1>
+    
+    <!-- 大模型API配置区 -->
+    <div class="section">
+      <h2>大模型API配置</h2>
+      <div class="input-group">
+        <label for="apiUrl">API地址:</label>
+        <input type="url" id="apiUrl" placeholder="https://api.xxx.com/v1/chat/completions">
+      </div>
+      <div class="input-group">
+        <label for="apiKey">API密钥:</label>
+        <input type="password" id="apiKey" placeholder="sk-xxx格式的密钥">
+      </div>
+    </div>
+    
+    <!-- 页面元素配置区 -->
+    <div class="section">
+      <h2>页面元素配置</h2>
+      <div class="input-group">
+        <label for="targetSelector">目标文本框CSS选择器:</label>
+        <input type="text" id="targetSelector" placeholder="#txt2img_prompt, .prompt-input等">
+        <small>右键元素→检查→复制CSS选择器</small>
+      </div>
+      <div class="input-group">
+        <label for="buttonSelector">目标按钮CSS选择器:</label>
+        <input type="text" id="buttonSelector" placeholder="#generate-btn, .generate-button等">
+        <small>右键元素→检查→复制CSS选择器</small>
+      </div>
+    </div>
+    
+    <!-- 执行配置区 -->
+    <div class="section">
+      <h2>执行配置</h2>
+      <div class="input-group">
+        <label for="repeatCount">重复执行次数:</label>
+        <input type="number" id="repeatCount" min="1" max="10" value="1">
+        <small>范围：1-10次</small>
+      </div>
+      <button id="executeBtn">开始生成并执行</button>
+      <button id="stopBtn" style="display:none;">停止执行</button>
+    </div>
+    
+    <!-- 操作日志区 -->
+    <div class="section">
+      <h2>操作日志</h2>
+      <div id="logArea" class="log-area"></div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
